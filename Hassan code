@@ -10,6 +10,10 @@ var collection = ee.ImageCollection('COPERNICUS/S2_SR')
   .select(['B2','B3','B4','B8','B11']);
 
 // ======================= ADD INDICES =======================
+//
+//
+//
+//
 function addIndices(img) {
   var red  = img.select('B4');
   var nir  = img.select('B8');
